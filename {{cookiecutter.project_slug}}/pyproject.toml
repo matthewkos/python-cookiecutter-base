@@ -1,0 +1,31 @@
+[project]
+name = "{{ cookiecutter.project_slug }}"
+version = "{{ cookiecutter.version }}"
+description = "{{ cookiecutter.description }}"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "{{ cookiecutter.license }}" }
+authors = [ { name = "{{ cookiecutter.author_name }}", email = "{{ cookiecutter.email }}" } ]
+dependencies = [
+    "structlog>=23.1.0"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+# Developer dependencies installed with: pip install '.[dev]'
+dev = [
+  "pytest>=7.0",
+  "ruff>=0.12",
+  "mypy>=1.0",
+  "build>=0.10",
+  "twine>=4.0",
+  "prospector>=1.5"
+]
+
+[build-system]
+requires = ["hatchling>=1.11"]
+build-backend = "hatchling.build"

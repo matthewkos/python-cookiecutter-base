@@ -1,0 +1,9 @@
+{
+  "license": "MIT",
+  "version": "0.1.0",
+  "email": "you@example.com",
+  "author_name": "Your Name",
+  "description": "A short description.",
+  "project_slug": "my_project",
+  "project_name": "My Project"
+}

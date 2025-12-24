@@ -1,0 +1,21 @@
+# Prospector configuration for projects generated from this template
+ignore_patterns:
+  - .venv
+  - .venv/
+  - .pytest_cache
+
+output-format: grouped
+
+tools:
+  - pylint
+  - mccabe
+  - pep8
+  - pydocstyle
+  - radon
+
+pylint:
+  disable:
+    - C0114
+    - C0115
+    - C0116
+

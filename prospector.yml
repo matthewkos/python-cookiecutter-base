@@ -1,0 +1,25 @@
+# Prospector configuration for the cookiecutter-base repo
+# See https://prospector.readthedocs.io/
+
+ignore_patterns:
+  - .venv
+  - .tmpenv
+  - .git
+
+output-format: grouped
+
+# Default tools and their configuration
+tools:
+  - pylint
+  - mccabe
+  - pep8
+  - pydocstyle
+  - radon
+
+# Pylint settings override
+pylint:
+  disable:
+    - C0114  # missing-module-docstring
+    - C0115  # missing-class-docstring
+    - C0116  # missing-function-docstring
+
